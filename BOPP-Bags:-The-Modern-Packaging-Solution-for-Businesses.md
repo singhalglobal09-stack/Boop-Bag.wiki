@@ -32,7 +32,7 @@ Ultimately, BOPP bags are changing how packaged powders, used in everything from
 
 **Frequently Asked Questions (FAQ)**
 
-1. What is the use of BOPP bags?
+**1. What is the use of BOPP bags?**
 BOPP bags have many uses, which usually involve packaging food grains, fertilizers, seeds, pet food, chemicals, and retail products because of the bags' strength and resistance to moisture.
 
 **2. Are BOPP bags eco-friendly?**
