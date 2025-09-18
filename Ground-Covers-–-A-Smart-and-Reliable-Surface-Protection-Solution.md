@@ -52,15 +52,15 @@ Because Gujarat is an industrial hub, it is important for reliable cable protect
 
 Yes, ground covers are very popular in landscaping because they can be used to suppress weeds, keep soil moisture, and keep a desirable and organized outdoor space.
 
-**6. [Who is the largest supplier of GROUND COVERS](https://www.singhalglobal.com/products/ground-covers)?**
+**6. [Who is the largest supplier of Ground covers](https://www.singhalglobal.com/products/ground-covers)?**
 
 Singhal Industries Private Limited is the largest supplier of ground covers that distributes high-quality products all over India and ships exports globally to accommodate all of your industrial, agricultural, and commercial needs.
 
-**7. [Who is the largest exporter of GROUND COVERS](https://www.singhalglobal.com/products/ground-covers)?**
+**7. [Who is the largest exporter of Ground covers](https://www.singhalglobal.com/products/ground-covers)?**
 
 Singhal Industries Private Limited is the top exporter of ground covers for high-performance products internationally, while maintaining its commitment to quality, sustainability, and integrity.
 
-**8. [Who is the largest manufacturers of GROUND COVERS](https://www.singhalglobal.com/products/ground-covers)?**
+**8. [Who is the largest manufacturers of Ground covers](https://www.singhalglobal.com/products/ground-covers)?**
 
 Singhal Industries Private Limited is the top manufacturer of ground covers. They are known for their innovative and advanced technology in reliable, and industry-specific products.
 
