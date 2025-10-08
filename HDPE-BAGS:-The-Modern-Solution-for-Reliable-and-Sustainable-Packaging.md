@@ -52,7 +52,7 @@ Because Singhal Industries Pvt Ltd represents the highest quality, reaches to be
 
 HDPE bags are 100% recyclable, and can be reused many times, providing an environmentally friendly alternative to traditional plastic packaging.
 
-**6. What does a plastic bag 50kg mean? **
+**6. What does a plastic bag 50kg mean?**
 
 A plastic bag 50kg has the capacity of being able to hold 50 kilograms of product, better known as poly bags, which are sourceable in agricultural, chemicals, and industrial applications.
 
